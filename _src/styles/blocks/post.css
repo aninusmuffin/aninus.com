@@ -26,3 +26,7 @@
 .post > .content {
     --wrapper-max-width: var(--measure);
 }
+
+.post > .progress {
+    --progress-bar-start: -0.11;
+}

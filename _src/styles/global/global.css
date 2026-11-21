@@ -493,3 +493,32 @@ details[open]::details-content {
  }
 }
 
+
+.progress {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--space-xs);
+    z-index: 99;
+}
+
+.progress > .filler {
+  height: 100%;
+  background: var(--color-accent);
+  transform-origin: left;
+  transform: scaleX(0);
+
+  animation: grow-bar linear both;
+  animation-timeline: scroll(root);
+  animation-duration: 1ms; /* Firefox requires this to apply the animation */
+}
+
+@keyframes grow-bar {
+  from {
+    transform: scaleX(var(--progress-bar-start, 0)) ;
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
